@@ -1,5 +1,5 @@
 ---
-preview: true
+preview: false
 alwaysApprove:
   - docs/**
 neverApprove:
@@ -8,6 +8,8 @@ neverApprove:
   - .macroscope/**
 ---
 Hold security-sensitive changes for human review. Documentation-only changes under docs/ are routine.
+
+
 
 
 
